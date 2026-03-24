@@ -1,0 +1,44 @@
+{
+  "services": [
+    {
+      "title": "Precision Barbing",
+      "description": "Experience the 'Gentleman's Lounge' ritual. Artisanal fades and classic hot towel straight-razor shaves.",
+      "image": "https://r2-bucket.flowith.net/f/e18dfc1d2d6ef83b/premium_barbering_service_closeup_index_1.jpeg"
+    },
+    {
+      "title": "Haircuts & Styling",
+      "description": "Bespoke cutting for the modern woman and man. From sharp bobs to customized color balayage.",
+      "image": "https://r2-bucket.flowith.net/f/d2a710f870d6c10c/luxury_salon_interior_visualization_index_0.jpeg"
+    },
+    {
+      "title": "Braiding & Rituals",
+      "description": "Intricate, protective braiding artistry and specialized scalp-health detox treatments.",
+      "image": "https://r2-bucket.flowith.net/f/ec57290602ee4043/luxury_hair_braiding_closeup_index_4.jpeg"
+    },
+    {
+      "title": "Luxe Nail Care",
+      "description": "Russian manicures and 'bling-worthy' designs featuring 24K gold accents on marble surfaces.",
+      "image": "https://r2-bucket.flowith.net/f/ceb42d663e8da271/elegant_manicure_nail_care_scene_index_2.jpeg"
+    },
+    {
+      "title": "Facials & Skin",
+      "description": "Targeted skin therapies including 24K gold facials and deep-pore detoxification for a radiant glow.",
+      "image": "https://r2-bucket.flowith.net/f/a0ae720bcda7a845/luxury_spa_treatment_scene_index_3.jpeg"
+    },
+    {
+      "title": "Spa & Relaxation",
+      "description": "Signature 'Black Gold Scrub' and body wraps in treatment rooms designed for deep meditation.",
+      "image": "https://images.unsplash.com/photo-1544161515-4af6b1d462c2?q=80&w=2070&auto=format&fit=crop"
+    }
+  ],
+  "gallery": [
+    "https://r2-bucket.flowith.net/f/d2a710f870d6c10c/luxury_salon_interior_visualization_index_0.jpeg",
+    "https://r2-bucket.flowith.net/f/e18dfc1d2d6ef83b/premium_barbering_service_closeup_index_1.jpeg",
+    "https://r2-bucket.flowith.net/f/ceb42d663e8da271/elegant_manicure_nail_care_scene_index_2.jpeg",
+    "https://r2-bucket.flowith.net/f/ec57290602ee4043/luxury_hair_braiding_closeup_index_4.jpeg",
+    "https://r2-bucket.flowith.net/f/a0ae720bcda7a845/luxury_spa_treatment_scene_index_3.jpeg",
+    "https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1974&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=2087&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1595475243692-3b65bb2a8f41?q=80&w=2000&auto=format&fit=crop"
+  ]
+}
